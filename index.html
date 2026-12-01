@@ -4,29 +4,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery</title>
+    <meta name="description" content="An accessible, responsive image gallery with horizontal scrolling">
+    <title>Gallery Scroller</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="fontawesome/css/all.min.css"> <!-- Using local Font Awesome files -->
 </head>
 
 <body>
-    <div class="gallery-wrap">
-        <span class="arrow-btn" id="backBtn"><i class="fas fa-chevron-left"></i></span>
-        <div class="gallery">
-            <div>
-                <span><img src="./pic (1).jpg" alt="Image 1"></span>
-                <span><img src="./pic (2).jpg" alt="Image 2"></span>
-                <span><img src="./pic (3).jpg" alt="Image 3"></span>
+    <main>
+        <h1 class="sr-only">Image Gallery</h1>
+        <div class="gallery-wrap">
+            <button 
+                class="arrow-btn" 
+                id="backBtn" 
+                aria-label="Scroll to previous images"
+                type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <div class="gallery" role="region" aria-label="Image gallery" tabindex="0">
+                <div class="gallery-row">
+                    <div class="gallery-item">
+                        <img data-src="./pic (1).jpg" alt="Sample image 1" loading="lazy" class="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img data-src="./pic (2).jpg" alt="Sample image 2" loading="lazy" class="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img data-src="./pic (3).jpg" alt="Sample image 3" loading="lazy" class="lazy">
+                    </div>
+                </div>
+                <div class="gallery-row">
+                    <div class="gallery-item">
+                        <img data-src="./pic (4).jpg" alt="Sample image 4" loading="lazy" class="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img data-src="./pic (5).jpg" alt="Sample image 5" loading="lazy" class="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img data-src="./pic (6).jpg" alt="Sample image 6" loading="lazy" class="lazy">
+                    </div>
+                </div>
             </div>
-            <div>
-                <span><img src="./pic (4).jpg" alt="Image 4"></span>
-                <span><img src="./pic (5).jpg" alt="Image 5"></span>
-                <span><img src="./pic (6).jpg" alt="Image 6"></span>
-            </div>
+            <button 
+                class="arrow-btn" 
+                id="nextBtn" 
+                aria-label="Scroll to next images"
+                type="button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
         </div>
-        <span class="arrow-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></span>
-    </div>
-    <script src="app.js"></script>
+    </main>
+    <script type="module" src="/app.js"></script>
 </body>
 
 </html>

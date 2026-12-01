@@ -1,0 +1,32 @@
+{
+  "name": "gallery-scroller",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "An accessible, responsive image gallery with horizontal scrolling",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [
+    "gallery",
+    "image-scroller",
+    "accessible",
+    "vanilla-js"
+  ],
+  "author": "Arnav Singh",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "eslint": "^9.17.0",
+    "globals": "^15.14.0",
+    "happy-dom": "^15.11.7",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}
